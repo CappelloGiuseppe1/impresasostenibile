@@ -1,0 +1,16 @@
+.colore {
+  color: #00ff11;
+  text-align: center;
+}
+
+.immagine {
+  display: block;
+  margin: 0 auto;
+}
+
+/* bottone centrato */
+.section2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

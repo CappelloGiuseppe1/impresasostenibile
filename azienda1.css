@@ -1,0 +1,120 @@
+
+.pagina {
+    width: 210mm;       /* larghezza A4 */
+    height: 297mm;      /* altezza A4 */
+    background-color: #ffffff;
+    margin: 20px auto;  /* margine lasciato rispetto a sinistra */
+    padding: 30px;
+    border: 1px solid #000; /* bordo pagina */
+
+}
+.pagina1 {
+    width: 210mm;       /* larghezza A4 */
+    height: 297mm;      /* altezza A4 */
+    background-color: #ffffff;
+    margin: 20px auto;
+    padding: 30px;
+    border: 1px solid #000;
+
+}
+   
+/* Header */
+.header1 {
+    background-image: url("sfondo.jpg");
+    color: rgb(25, 23, 23);
+    text-align: center;
+    padding: 35px;
+    font-weight: bold;
+}
+.header2 {
+   background-color: #f0b338;
+    color: rgb(232, 226, 226);
+    text-align: center;
+    padding: 30px;
+    font-weight: bold;
+}
+
+/* Sezioni */
+section {
+    width: 91%;               /* larghezza della sezione */
+    height:45%;
+    margin: 20px auto;        /* centrata orizzontalmente */
+    padding: 35px;            /* spazio interno */
+    border: 3px solid #1A73E8; /* bordo definito */
+    border-radius: 15px;       /* bordi arrotondati */
+    background-color: #ffffff; /* sfondo bianco */
+  }
+.section2 {
+    width: 91%;               /* larghezza della sezione */
+    height:25%;
+    margin: 20px auto;        /* centrata orizzontalmente */
+    padding: 35px;            /* spazio interno */
+    border: 3px solid #1A73E8; /* bordo definito */
+    border-radius: 15px;       /* bordi arrotondati */
+    background-color: #ffffff; /* sfondo bianco */
+  }
+.section3 {
+    width: 91%;               /* larghezza della sezione */
+    height:20%;
+    margin: 20px auto;        /* centrata orizzontalmente */
+    padding: 35px;            /* spazio interno */
+    border: 3px solid #1A73E8; /* bordo definito */
+    border-radius: 15px;       /* bordi arrotondati */
+    background-color: #ffffff; /* sfondo bianco */
+
+  }
+.section4 {
+    width: 91%;               /* larghezza della sezione */
+    height:50%;
+    margin: 20px auto;        /* centrata orizzontalmente */
+    padding: 35px;            /* spazio interno */
+    border: 3px solid #1A73E8; /* bordo definito */
+    border-radius: 15px;       /* bordi arrotondati */
+    background-color: #ffffff; /* sfondo bianco */
+  }
+.rettangolo {
+    width: 295px;
+    height: 100px;
+    background-color: #f0ebeb;        
+    border: 1px solid black;
+    display: flex;             /* Attivo flexbox: serve per gli allineamenti */
+    justify-content: center;   /* Centro orizzontalmente */
+    align-items: center; 
+    font-weight: bold; 
+}
+.rettangolo2{
+    width: 295px;
+    height: 100px;
+    background-color: #f0ebeb; 
+    border: 1px solid black;
+    display: flex;             /* Attivo flexbox: serve per gli allineamenti */
+    justify-content: center;   /* Centro orizzontalmente */
+    align-items: center;       /* Centro verticalmente */
+     font-weight: bold;        /*grossezza testo*/
+    position: absolute;  /* posizione libera */
+    top: 1582px;           /* distanza dall’alto della pagina */
+    left: 800px;         /* distanza dal bordo sinistro */
+}
+
+.formato{
+ text-align: justify;
+    position:relative; /*posizione relativa rispetto al suo contenitore*/
+    top:-30px;
+}
+.mini_sezione{
+  border: 1px solid black;
+  width: 295px;
+  background-color:#e41111;
+}
+.mini_sezione2{
+    position: absolute;  /* posizione libera */
+    top: 1511px;           /* distanza dall’alto della pagina */
+    left: 800px;         /* distanza dal bordo sinistro */
+    border: 1px solid black;
+    width: 295px;
+    background-color:#e41111;
+}
+.formato2
+{
+    text-decoration: none;
+}
